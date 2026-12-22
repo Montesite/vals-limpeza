@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://valsservicosdelimpeza.com.br/sitemap.xml
